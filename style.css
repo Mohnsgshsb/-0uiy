@@ -1,0 +1,35 @@
+body{
+margin:0;font-family:'Segoe UI',Tahoma;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+.glass{
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(18px);
+border-radius:20px;
+box-shadow:0 12px 45px rgba(0,0,0,.4);
+}
+.sidebar{
+position:fixed;width:240px;height:100vh;padding:20px;
+}
+.sidebar a{
+display:block;padding:14px;margin-bottom:12px;
+border-radius:14px;text-decoration:none;color:white;
+transition:.3s;font-size:16px;
+}
+.sidebar a:hover{background:#00c6ff;transform:translateX(6px);}
+.main{margin-left:270px;padding:40px;}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+.card{
+padding:30px;
+text-align:center;
+font-size:18px;
+}
+.card b{
+font-size:32px;
+color:#00c6ff;
+}
